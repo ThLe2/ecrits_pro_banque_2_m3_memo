@@ -60,15 +60,46 @@ footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 1
 @media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
 @media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-td{vertical-align:top}td:first-child{white-space:nowrap}</style></head>
+td{vertical-align:top}td:first-child{white-space:nowrap}
+.schema{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:18px 18px 20px;margin:18px 0;page-break-inside:avoid;break-inside:avoid}
+.schema .tete{text-align:center;font-family:Georgia,serif;font-size:18px;color:var(--prune-fonce);margin:0 0 4px}
+.schema .pp{text-align:center;margin:0 auto 14px;display:block;width:max-content;background:var(--prune);color:#fff;font-weight:800;padding:6px 18px;border-radius:20px;font-size:14px}
+.schema .cols{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:14px;align-items:stretch}
+.schema .col{display:flex;flex-direction:column;align-items:center;gap:8px}
+.schema .aux{width:100%;text-align:center;background:var(--prune-clair);border:2px solid var(--prune);border-radius:8px;padding:8px 6px;font-weight:800;color:var(--prune-fonce);font-size:15px}
+.schema .fl{font-size:22px;line-height:1;color:var(--prune)}
+.schema .q{width:100%;text-align:center;background:#FCF8F0;border:1px dashed var(--amb);border-radius:20px;padding:6px;font-size:13.5px;color:#8A6418}
+.schema .q b{display:block;font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+.schema .branches{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.schema .br{display:flex;flex-direction:column;align-items:center;gap:6px}
+.schema .cas{width:100%;text-align:center;background:#fff;border:1px solid var(--filet);border-radius:6px;padding:5px;font-size:13px}
+.schema .res{width:100%;text-align:center;background:var(--prune-fonce);color:#fff;border-radius:8px;padding:10px 8px;font-weight:800;font-size:14px;line-height:1.35}
+.schema .res small{display:block;font-weight:400;font-size:11.5px;color:#EAD3E3;margin-top:3px}
+.schema .ex{font-size:12.5px;color:var(--gris-moyen);text-align:center;font-style:italic}
+@media(max-width:640px){.schema .cols{grid-template-columns:1fr}}
+</style></head>
 <body>
 <header class="bandeau"><div class="wrap">
- <div class="chapitre">Écrits professionnels · banque 2/5 <span>/</span> Module 3</div><h1>L'accord du participe passé</h1><p class="sous">Fiche mémo — employé seul, avec être, avec avoir</p>
+ <div class="chapitre">Écrits professionnels 2 · banque <span>/</span> Module 3</div><h1>L'accord du participe passé</h1><p class="sous">Fiche mémo — employé seul, avec être, avec avoir</p>
 </div></header>
 <div class="wrap">
 <a class="dl" href="EPB_2_M3_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
 
-<h2><span class="num">1 ·</span>Trouver la bonne terminaison</h2>
+<h2><span class="num">1 ·</span>Le schéma à garder sous les yeux</h2>
+<div class="schema">
+<p class="tete">S'en sortir sans sortir avec les participes passés</p>
+<span class="pp">Participe passé</span>
+<div class="cols">
+ <div class="col"><div class="aux">Avec être</div><div class="fl">↓</div><div class="res">Accord avec le sujet</div><div class="ex">Votre carte est expédiée.</div></div>
+ <div class="col"><div class="aux">Avec avoir</div><div class="fl">↓</div><div class="q"><b>Cherchez le COD</b>Qui ? Quoi ? après le participe</div>
+  <div class="branches">
+   <div class="br"><div class="cas">Absent ou placé après</div><div class="fl">↓</div><div class="res">Pas d'accord</div><div class="ex">Nous avons reçu vos relevés.</div></div>
+   <div class="br"><div class="cas">Placé avant</div><div class="fl">↓</div><div class="res">Accord avec le COD</div><div class="ex">Les relevés que nous avons reçus</div></div>
+  </div></div>
+ <div class="col"><div class="aux">Employé seul</div><div class="fl">↓</div><div class="res">Accord comme un adjectif<small>en genre et en nombre, avec le nom auquel il se rapporte</small></div><div class="ex">les frais prélevés</div></div>
+</div></div>
+
+<h2><span class="num">2 ·</span>Trouver la bonne terminaison</h2>
 <div class="carte">
 <p>Avant d'accorder, il faut écrire la bonne lettre finale. Un réflexe suffit : <b>mettez le participe au féminin</b>, la lettre muette s'entend.</p>
 <table><thead><tr><th>Terminaison</th><th>Verbes</th><th>Test du féminin</th></tr></thead><tbody>
@@ -80,7 +111,7 @@ td{vertical-align:top}td:first-child{white-space:nowrap}</style></head>
 <div class="enc al"><span class="t">LA CONFUSION À ÉVITER</span>-é ou -er ? Remplacez par <b>pris / prendre</b> (vu en écrits pro 1) : « la carte a été bloqu<b>ée</b> » (prise), « merci de bloqu<b>er</b> la carte » (prendre).</div>
 </div>
 
-<h2><span class="num">2 ·</span>Les trois règles qui couvrent l'essentiel</h2>
+<h2><span class="num">3 ·</span>Les trois règles qui couvrent l'essentiel</h2>
 <div class="carte">
 <table><thead><tr><th>Cas</th><th>La règle</th><th>Exemples en banque</th></tr></thead><tbody>
 <tr><td><b>Employé seul</b></td><td>Il s'accorde comme un adjectif avec le nom qu'il accompagne.</td><td>les pièces <b>demandées</b> · une opération <b>contestée</b> · les frais <b>prélevés</b></td></tr>
@@ -90,7 +121,7 @@ td{vertical-align:top}td:first-child{white-space:nowrap}</style></head>
 <div class="enc"><span class="t">LA MÉTHODE AVEC AVOIR</span>Posez la question <b>« quoi ? »</b> ou <b>« qui ? »</b> après le participe. Si la réponse se trouve <b>avant</b> le verbe (souvent « que », « l' », « les »), accordez avec elle. Sinon, n'accordez pas.</div>
 </div>
 
-<h2><span class="num">3 ·</span>Les cas qui reviennent dans les écrits bancaires</h2>
+<h2><span class="num">4 ·</span>Les cas qui reviennent dans les écrits bancaires</h2>
 <div class="carte">
 <table><thead><tr><th>Phrase type</th><th>Raisonnement</th></tr></thead><tbody>
 <tr><td>Les relevés que vous nous avez <b>transmis</b></td><td>Transmis quoi ? « que » = les relevés, avant → masculin pluriel (le s est déjà là).</td></tr>
@@ -102,7 +133,7 @@ td{vertical-align:top}td:first-child{white-space:nowrap}</style></head>
 </tbody></table>
 </div>
 
-<h2><span class="num">4 ·</span>À retenir</h2>
+<h2><span class="num">5 ·</span>À retenir</h2>
 <div class="carte">
 <ol class="q"><li>Mettez le participe au féminin pour trouver sa lettre finale.</li><li>Seul ou avec être : accord avec le nom ou le sujet.</li><li>Avec avoir : jamais d'accord avec le sujet ; accord avec le COD seulement s'il est placé avant.</li><li>« a été », « ont été » : c'est l'auxiliaire être — accord avec le sujet.</li></ol>
 </div>
